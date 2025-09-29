@@ -57,11 +57,11 @@ return num1 / num2;
 }
 
 function puissance(num1, num2){
-return num1.math.power(num2);
+return Math.pow(num1,num2);
 }
 
 function racine_carree(num){
-return num.math.power(0.5);
+return Math.power(num,0.5);
 }
 
 function factorielle(num){
