@@ -46,7 +46,7 @@ return num1 * num2;
 }
 
 function Division(num1, num2){
-    if (num1 == 0 || num2 == 0){
+    if (num1 == 0){
         console.log("invalid operation!");
     }
     else{
